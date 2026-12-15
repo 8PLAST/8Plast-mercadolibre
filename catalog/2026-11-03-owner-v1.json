@@ -19,6 +19,7 @@
     "Leña: ancho ya incluye fuelle",
     "Todas las bolsas de consorcio de 8Plast son con fuelle, en todas las medidas y colores. Confirmado por Lucas el 2026-11-12. No ofrecer versión sin fuelle sin confirmación expresa",
     "Todas las bolsas cristal son vírgenes",
+    "Confirmado por Lucas el 2026-12-14: las bolsas cristal y las bolsas para hielo, cuando la familia de la publicación esté identificada sin ambigüedad, son de polietileno virgen y aptas para alimentos y freezer. Si preguntan por estos usos o por certificación, aclarar brevemente que actualmente no contamos con certificación de aptitud alimentaria. No extender a otras familias ni a cocción.",
     "Rollos: validar variante completa, material y metros; 50 cm solo 70 mic y 100 m confirmados"
   ],
   "families": [
@@ -755,15 +756,25 @@
           "id": "ice-25x40-50",
           "width_cm": 25,
           "length_cm": 40,
-          "real_microns_per_face": 50,
+          "real_microns_per_face": 60,
+          "commercial_ice_capacity_kg": 2,
+          "published_microns": null
+        },
+        {
+          "id": "ice-25x50-65",
+          "width_cm": 25,
+          "length_cm": 50,
+          "real_microns_per_face": 65,
+          "commercial_ice_capacity_kg": 3,
           "published_microns": null
         }
       ],
       "load_guarantee_kg": null,
       "virgin": true,
-      "commercial_ice_capacity_kg": 2,
-      "construction": "Sellada en fondo y abierta arriba para cierre con nudo",
-      "only_confirmed_size": true
+      "food_contact_commercial": true,
+      "freezer_commercial": true,
+      "food_certification": false,
+      "construction": "Sellada en fondo y abierta arriba para cierre con nudo"
     }
   ]
 }
